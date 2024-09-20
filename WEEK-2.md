@@ -1,8 +1,14 @@
 Initial Ideas: 
 
 1.generate a falling effect with album cover (rectangles) or shapes. 
+
+
 2.Waves in the ocean change direction every time you click the mouse
+
+
 3.Conveyor belt with food using the text code to label food items after each click
+
+
 4.Sky with rain falling or alternating shapes and colors as the rain with an umbrella
 
 My focus is to keep the focus on changing the colors or direction of the object using the mouse click variable. I want to use differing sizes and opacity.
