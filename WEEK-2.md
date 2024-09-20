@@ -27,3 +27,8 @@ https://editor.p5js.org/Mikey316/sketches/rJMp5kPp
 https://www.youtube.com/watch?v=XATr_jdh-44
 https://editor.p5js.org/annA/sketches/zaqrFwMH5
 
+READING #1/WEEK2
+1. In Kate Compton’s analysis she describes various methods and approaches to generative design. I found the comparison between Human and generative design quite interesting, while computers are calculative and methodical, humans have the ability to make estimation and weigh precedents to make decisions based on those factors. However, using generative design, there leaves no room for mistakes which can obviously be made by human error/design. The most interesting portion of this reading was the acknowledgments of behavioral variables that algorithms may pull from including genetic algorithms. I also find the 10,000 bowls of oatmeal scenario quite interesting because it speaks to the constraints that both human and computers face. While we can digitally generate 10,000 bowls of oatmeal it may not be immediately obvious the differences in the various bowls however it would take an incredible amount of time and intellectual labor for a human to create those unique bowls. This speaks to the complexity and of generative design. I am curious to see how generative technologies grow over the next decade. 
+
+READING #2/WEEK2
+2. This reading discussed input vs. output using logic. Logic refers to the language and commands that we give software or technology in general to initiate an output. This 
