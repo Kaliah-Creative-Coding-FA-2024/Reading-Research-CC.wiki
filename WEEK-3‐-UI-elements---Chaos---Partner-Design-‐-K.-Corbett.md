@@ -9,7 +9,11 @@ This week, I wanted to build off the design I created last week. Introducing a U
 ## Console Log message corresponding to button: 
 <img width="343" alt="Screenshot 2024-09-27 at 2 23 21 AM" src="https://github.com/user-attachments/assets/afe02457-593b-489c-9ded-bf6fe7362e4a">
 
-When working in pairs, Yuting and I had similar designs. in terms of color and the shapes that we utilized. We combined our code so that the button and the falling circles would still be present without the button being clicked as well as the static circles as the frame of the entire design. 
+When working in pairs, Yuting and I had similar designs. in terms of color and the shapes that we utilized. We combined our code so that the button and the falling circles would still be present without the button being clicked as well as the static circles as the frame of the entire design.
+
+https://editor.p5js.org/zhangzhangzhangisacat/full/ifQeiridk
+
+ 
 <img width="604" alt="Screenshot 2024-09-27 at 2 37 12 AM" src="https://github.com/user-attachments/assets/ce1066d0-12bd-4e68-a07a-9380aa7ab608">
 
 
