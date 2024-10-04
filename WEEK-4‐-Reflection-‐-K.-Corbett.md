@@ -12,3 +12,27 @@ _clocks were chronometers used at sea and were accurate up to a second or less p
 Considering that the world's understanding of time has been manipulated in some ways to benefit the economy, war, religious practices etc. is quite sobering. Upon reading this section specifically, I was reminded of the ways that indentured slaves, especially in the United States, were not taught how to read or tell time and would be punished if they were to seek out that knowledge. Isolating a group of people from something as universal as time keeps them from benefitting from said media/medium. This example can be likened to modern-day access to wireless internet. There are many communities that do not have uninterrupted access to the Internet as such, this limits the jobs they are able to work, their income, and education accessibility. 
 
 Another theme in this reading is the use or acceptance of "natural mediums". Towers, clouds, bells etc all being a part of communication and timing, helped move technology forward. I believe that John Peters work should be explored earlier in media/ communication education, especially with the introduction of Augmented, Virtual and other reality forms that will influence how society grows or perhaps hindered in the future. 
+
+Clock Project Ideation: 
+
+#1: **Clock based on the rate of urbanization in rural communities.**
+The clock will use the following categories to track urbanization: 
+* Median Income
+* Access to modern tech
+* Crops
+* Access to entertainment
+* Number of adults 21 yrs. + older
+* Number of births 
+![IMG_1019](https://github.com/user-attachments/assets/0c178a62-9d9c-4d48-b486-533c2cca8b67)
+
+#2. #1: **Clock based on song or artist popularity within a year to cover 365 days **
+The clock will use the following categories to track urbanization: 
+* Awards granted for said song and which month they were awarded
+* Streaming statistics (the plan is not to be super data forward)
+* Number of interviews conducted that included the artist
+* Number of times the song or musician's name was searched as popularity increased or decreased over the year
+
+
+
+
+
