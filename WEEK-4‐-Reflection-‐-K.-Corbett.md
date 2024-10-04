@@ -32,7 +32,4 @@ The clock will use the following categories to track urbanization:
 * Number of interviews conducted that included the artist
 * Number of times the song or musician's name was searched as popularity increased or decreased over the year
 
-
-
-
-
+https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHN4b3liZ2RmZGF5d284cHlnbGtsemE0emE1cjRybDZ0ZXM1Z2VqNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j6SDGmtPa3LtMZcIto/giphy.gif
