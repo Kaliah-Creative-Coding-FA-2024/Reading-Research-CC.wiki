@@ -1,1 +1,3 @@
-.
+## Algorithms of Oppressions x Safiya Umoja Noble
+
+This reading was relevant and important to the quality of information we receive online. As a black woman, this text felt historically reminiscent of the bias and stereotypical rhetoric that occurs in media. Similar to systemic racism, internet algorithms perpetuate the further disenfranchisement of particular racial groups. These biased algorithms significantly diminish the quality and accuracy of information garnered from search engines. Thus encouraging inequitable and unfair treatment of these groups. While categorized as "_neutral territory_" the internet and its algorithms have proven it otherwise. This study shows us that digital means of information are and have always been at risk for the same systemic biases. 
