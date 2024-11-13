@@ -9,9 +9,10 @@ Initial Ideas:
 3.Conveyor belt with food using the text code to label food items after each click
 
 
-4.Sky with rain falling or alternating shapes and colors as the rain with an umbrella
+4. Sky with rain falling or alternating shapes and colors as the rain with an umbrella
 
-My focus is to keep the focus on changing the colors or direction of the object using the mouse click variable. I want to use differing sizes and opacity.
+My focus is to keep the focus on changing the colors or direction of the object using the mouse click variable. I want to use differing sizes and opacity and colors. 
+
 <img width="450" alt="Screenshot 2024-09-20 at 10 47 32 AM" src="https://github.com/user-attachments/assets/09e0830d-1a0b-4a70-b63c-05cd2739e06b">
 
 
