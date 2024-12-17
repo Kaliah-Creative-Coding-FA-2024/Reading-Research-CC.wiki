@@ -12,6 +12,6 @@ Reference: https://editor.p5js.org/Masrur/sketches/vOhg8gDDD
 In my own sketch, I chose to have the user select the day in which they wished to view the data. Based on the amount of water consumed, the bars would grow or decrease. https://editor.p5js.org/kc4303/full/QNNLwA
 
 <img width="316" alt="Screenshot 2024-12-16 at 11 50 04 PM" src="https://github.com/user-attachments/assets/e48c2b63-ebce-4d35-9dca-43cbe6c5d4ab" />
-YCP
+
 
 
