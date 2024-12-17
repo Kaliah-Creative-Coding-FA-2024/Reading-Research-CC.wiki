@@ -28,6 +28,10 @@ _What work do images do in AI systems? What are computers meant to recognize in 
 
 Machine Learning requires data, this amplifies the conversation around data privacy. While machines can intake data, they have no way to describe the images. Through training sets like ImageNet AI can be trained based on categories, colors, parts of speech (nouns, adverbs etc.). While the data sets have trained AI for decades there is still room for improvement as there can be many limitations. A human can describe things based off of experience, the five senses and social and situational awareness. These are all things that cannot be captured through machine learning.
 
+### Working With Faces: 
+As discussed in Excavating AI, machines are being taught using classifications and categorical information. FaceWork uses face analysis to explore the complexities of facial recognition. Using "smiles" as the main attribute for this work participants were asked to smile genuinely. A question I posed during the reading "How can a real or genuine smile be detected or determined by a machine?" Specifically referencing the "Cheese" project by Christian Moeller, learn that various measurements and facial data allows the machine to deduce whether or not a smile is real or not. Sincerity vs Attribution data seems to be conflated here. Sincerity is not actually being measured, it is the metric for which a persons 
+smile either fits or does not fit in the parameters of the face detection software. 
+
 
 Facial Weaponization: 
 
