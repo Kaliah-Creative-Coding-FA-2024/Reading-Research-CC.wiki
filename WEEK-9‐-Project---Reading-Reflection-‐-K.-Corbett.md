@@ -1,4 +1,4 @@
-Experimental Camera Project: 
+### ### Experimental Camera Project: 
 
 I wanted to incorporate the camera in a way that engages both the user and the console upon interaction. By clicking any of the buttons a small video capture will appear on screen. The console will then display the following message: 
 
@@ -18,11 +18,15 @@ MY SKETCH:
 <img width="689" alt="Screenshot 2024-12-17 at 8 39 48 AM" src="https://github.com/user-attachments/assets/e17f0407-5662-4bbc-b8bb-c6653bd7e0de" />
 
 
-
 **Reading Research:** 
 
+Excavating AI: 
 
+Excavating AI examines the logic used to train AI, specifically in the identification of images and objects. The author poses several questions: 
 
+_What work do images do in AI systems? What are computers meant to recognize in an image and what is misrecognized or even completely invisible?_
+
+Machine Learning requires data, this amplifies the conversation around data privacy. While machines can intake data, they have no way to describe the images. Through training sets like ImageNet AI can be trained based on categories, colors, parts of speech (nouns, adverbs etc.). While the data sets have trained AI for decades there is still room for improvement as there can be many limitations. A human can describe things based off of experience, the five senses and social and situational awareness. These are all things that cannot be captured through machine learning.
 
 
 
