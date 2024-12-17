@@ -2,4 +2,6 @@ W.E.B Du Bois's Data Portraits : Visualizing Black America
 
 Data visualization as it pertains to personal data has shown it's importance historically as an archive of the state of the world for a particular time. Du Bois ability to capture data in this way included real data and illustrations to accompany and include the data sets far preceded some of the official data visualization practices and standards that would bleed over into 21st centuries and computer age. 
 
-While the Census collected data in  
+While the Census data has been collected since the late 1790's, it is important to note that slaves and those otherwise being held captive and considered sole property were not accurately accounted for. Thus resources could plausibly be withheld. Du Bois's data and visualizations not only help identify geography of the U.S during that time but the data creates a holistic overview of the events and how it impacted the movement and growth of the American people. 
+
+Data visualization is important because it often allows readers to more easily comprehend the large amounts of quantitative data. W.E.B Du Bois and his team created a sacred archive that is useful to the retelling of American History and the developments of data and racial metrics in the U.S.
