@@ -29,8 +29,6 @@ _What work do images do in AI systems? What are computers meant to recognize in 
 Machine Learning requires data, this amplifies the conversation around data privacy. While machines can intake data, they have no way to describe the images. Through training sets like ImageNet AI can be trained based on categories, colors, parts of speech (nouns, adverbs etc.). While the data sets have trained AI for decades there is still room for improvement as there can be many limitations. A human can describe things based off of experience, the five senses and social and situational awareness. These are all things that cannot be captured through machine learning.
 
 
+Facial Weaponization: 
 
-
-
-
-
+This video explores the ill-intended use of biometric data. The data of human faces is not only used to train AI but is in turn used to surveil the human population. Creating biased processes like the Fag face model.
