@@ -3,6 +3,7 @@ I created a game using the photo-resistor sensor. The object of the game is to c
 P5: https://editor.p5js.org/kc4303/sketches/DE1_3Si2r
 
 Screen-recording of the p5 sketch when sensor is covered: https://www.youtube.com/watch?v=FZ-6o_tKqw0
+Sensor testing during ideation phase: https://www.youtube.com/shorts/8kMbZd4cm9M
 
 ### READING: Sam Lavigne: Gaslighting your Boss:
 
