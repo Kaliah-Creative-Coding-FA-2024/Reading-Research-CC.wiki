@@ -1,9 +1,8 @@
 Using the premise of the [Arduino Starter Kit: Spaceship Interface ](https://projecthub.arduino.cc/SBR/spaceship-interface-217ded). I created a physical computation using 3 LED Lights, a button (then replaced with a sensor). 
 
 KC Process Videos: 
-https://youtube.com/shorts/8kMbZd4cm9M?si=HEmU4iBaNpOWtmis
-https://youtube.com/shorts/8kMbZd4cm9M
-
+https://www.youtube.com/shorts/DxCP32ZRsIA
+https://youtube.com/shorts/d47MuI-Um70?feature=share 
 
 ### **Bibliography: **
 
